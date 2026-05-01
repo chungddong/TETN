@@ -1,0 +1,15 @@
+# 환경 설정
+.env
+config.local.yaml
+
+# 데이터 및 실험 산출물
+data/
+experiments/
+
+# Word 문서 
+*.docx
+*.md
+
+# Python 캐시
+__pycache__/
+*.pyc

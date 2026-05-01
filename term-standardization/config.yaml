@@ -1,0 +1,28 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  output_dir: data/output
+  # 말뭉치 경로 — 로컬 환경에 맞게 수정 필요 (git에서 공유하지 않음)
+  # AI Hub 농산어촌 전문분야 한국어-외국어 병렬 말뭉치 데이터의 라벨링데이터 경로
+  corpus_dir: ""
+
+preprocess:
+  min_text_length: 10
+
+extraction:
+  min_freq: 3
+  max_term_len: 10  # 최대 어절 수
+
+variant:
+  edit_distance_threshold: 2
+
+clustering:
+  embedding_model: "jhgan/ko-sroberta-multitask"
+  umap_n_components: 10
+  umap_n_neighbors: 15
+  hdbscan_min_cluster_size: 5
+
+llm:
+  model: "claude-haiku-4-5-20251001"
+  max_tokens: 1024
+  batch_size: 20
